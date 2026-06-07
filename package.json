@@ -5,8 +5,8 @@
   "description": "Amazonの検索順位とレビューを毎日12時に取得しSlackへ通知するローカル常駐サーバー",
   "type": "module",
   "scripts": {
-    "start": "tsx src/index.ts",
-    "run-once": "tsx src/index.ts --run-now --exit-after-run",
+    "start": "tsx --env-file=.env src/index.ts",
+    "run-once": "tsx --env-file=.env src/index.ts --run-now --exit-after-run",
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit"
