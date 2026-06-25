@@ -11,6 +11,6 @@ export type SearchRankTarget = {
 export const TARGETS: readonly SearchRankTarget[] = [
   {
     asin: "B0GWQ8FDN6",
-    keywords: ["バートル", "空調服"],
+    keywords: ["バートル", "空調服","バートル ファン", "バートル AC10", "バートル 30V", "バートル 2026", "バートル ファンバッテリーセット"],
   },
 ];
